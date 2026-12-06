@@ -1,0 +1,134 @@
+/* style.css : mise en forme de l'application (reprise du TP4) */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-color: #ffffff;
+}
+
+/* Bloc principal */
+.container {
+    width: 800px;
+    margin: 30px auto;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+}
+
+/* ---------- Tableau ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1a8ccf;
+    color: #ffffff;
+    padding: 10px;
+    border-right: 1px solid #ffffff;
+}
+
+/* Lignes de données (classe row imposée) */
+.row td {
+    padding: 8px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.col_number {
+    text-align: center;
+    width: 70px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 60px;
+}
+
+/* ---------- Résumé (p1 et p3) ---------- */
+.resume {
+    background-color: #f2f2f2;
+    border-top: 1px solid #cccccc;
+    border-bottom: 1px solid #cccccc;
+    overflow: hidden;
+    padding: 0 8px;
+}
+
+#p1 {
+    float: left;
+}
+
+#p3 {
+    float: right;
+}
+
+/* ---------- Boutons de contrôle ---------- */
+.controles {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.controles form {
+    display: inline;
+}
+
+.btn {
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.btn_ajouter {
+    background-color: #12b312;
+}
+
+.btn_supprimer {
+    background-color: #ff0000;
+}
+
+.btn_console {
+    background-color: #b8860b;
+}
+
+.btn_bleu {
+    background-color: #1a6fc2;
+    font-size: 15px;
+    padding: 8px 25px;
+    margin-top: 15px;
+}
+
+/* ---------- Pages formulaires (formAdd, formDelete, dataJson) ---------- */
+.form_page {
+    width: 400px;
+}
+
+.form_page form {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.form_page label {
+    display: inline-block;
+    width: 70px;
+    margin-top: 12px;
+}
+
+.form_page input[type="text"] {
+    width: 260px;
+    padding: 4px;
+}
+
+.erreur {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.json {
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    word-wrap: break-word;
+}
